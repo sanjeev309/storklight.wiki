@@ -5,5 +5,6 @@ StorkLight is an Open-Source Side Scroller Game for Android™ built using LibGD
 This wiki will walk you through the code structure, relevant directory locations and basic know-how's so that you can begin contributing as well.
 
 * [Introduction](https://github.com/sanjeev309/storklight/wiki/Introduction)
-* [Program Structure](https://github.com/sanjeev309/storklight/wiki/Structure)
-* [Assets](https://github.com/sanjeev309/storklight/wiki/Assets)
+* [Directories](https://github.com/sanjeev309/storklight/wiki/Directories)
+* [GameStateManager](https://github.com/sanjeev309/storklight/wiki/GameStateManager)
+* [States](https://github.com/sanjeev309/storklight/wiki/States)
