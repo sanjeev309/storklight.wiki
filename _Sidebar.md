@@ -1,0 +1,3 @@
+- [Home](https://github.com/sanjeev309/storklight/wiki)
+- [Introduction](https://github.com/sanjeev309/storklight/wiki/Introduction)
+- [Directories](https://github.com/sanjeev309/storklight/wiki/Directories)
