@@ -2,3 +2,4 @@
 - [Introduction](https://github.com/sanjeev309/storklight/wiki/Introduction)
 - [Directories](https://github.com/sanjeev309/storklight/wiki/Directories)
 - [GameStateManager](https://github.com/sanjeev309/storklight/wiki/GameStateManager)
+- [States](https://github.com/sanjeev309/storklight/wiki/States)
