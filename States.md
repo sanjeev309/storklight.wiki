@@ -1,0 +1,1 @@
+State is the central abstract class which is implemented for every type of collective event in the game. An example implementation of State is the [PlayState](https://github.com/sanjeev309/storklight/blob/master/core/src/com/studio/sanjeev/storklight/states/PlayState.java) which consists of everything playable that in StorkLight. 
