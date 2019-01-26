@@ -9,8 +9,8 @@ This wiki will walk you through the code structure, relevant directory locations
 * [GameStateManager](https://github.com/sanjeev309/storklight/wiki/GameStateManager)
 * [States](https://github.com/sanjeev309/storklight/wiki/States)
 * [PlayState](https://github.com/sanjeev309/storklight/wiki/PlayState) 
-* [MenuState](https://github.com/sanjeev309/storklight/wiki/MenuState) _pending_
-* [Parallax Background](https://github.com/sanjeev309/storklight/wiki/Parallax) _pending_
-* [Stork](https://github.com/sanjeev309/storklight/wiki/Stork) _pending_
-* [Orbs](https://github.com/sanjeev309/storklight/wiki/Orbs) _pending_
-* [Collision Detection](https://github.com/sanjeev309/storklight/wiki/Collision) _pending_
+* [MenuState](https://github.com/sanjeev309/storklight/wiki/MenuState)
+* [Parallax Background](https://github.com/sanjeev309/storklight/wiki/Parallax)
+* [Stork](https://github.com/sanjeev309/storklight/wiki/Stork)
+* [Orbs](https://github.com/sanjeev309/storklight/wiki/Orbs)
+* [Collision Detection](https://github.com/sanjeev309/storklight/wiki/Collision)
