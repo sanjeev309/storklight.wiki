@@ -1,0 +1,3 @@
+StorkLight implements a very basic and fast approach to check collision between the orbs and its types. The approach uses the inclusiveness of the central point of an orb within the bounding box of the stork which is invisible to the user.
+
+The collision detection method is called and checked in very game state update according to which then the score, lives and kill condition are checked and game decisions made .
