@@ -1,6 +1,6 @@
 PlayState is the main playable game class that implements abstract class state. A structural view of all the classes that PlayState comprises of is as follows: 
 
-![Image](image/path)
+![Image](https://i.imgur.com/XcGfIwl.png)
 
 The PlayState is loaded when a user intends to begin the gameplay by transitioning from MenuState.
 
